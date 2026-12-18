@@ -1,0 +1,17 @@
+{
+  "name": "ops-dependency-supplychain-security",
+  "displayName": "Quét lỗ hổng thư viện mã nguồn mở (npm audit, Trivy) và khóa phiên bản",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-dependency-supplychain-security",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quét lỗ hổng thư viện mã nguồn mở (npm audit, Trivy) và khóa phiên bản - lớp bảo vệ chuỗi cung ứng phần mềm (Software Supply Chain Security): khóa | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-dependency-supplychain-security cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-dependency-supplychain-security"
+  ]
+}
